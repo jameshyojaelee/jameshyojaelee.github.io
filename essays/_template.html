@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!--
+    ESSAY TEMPLATE - copy this file, rename it to a URL-friendly slug
+    (e.g. essays/my-new-essay.html), then:
+      1. Set <title> and <meta name="description">.
+      2. Set the .essay-meta line (date + category) and the <h1>.
+      3. Replace the placeholder body between the WRITE HERE markers.
+      4. Add a matching .essay-item block to /essays.html.
+-->
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ED44XKSJCT"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-ED44XKSJCT');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essay Title &middot; James Hyojae Lee</title>
+    <meta name="description" content="One-sentence summary of the essay.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../stars.js" defer></script>
+</head>
+
+<body>
+    <article class="page">
+        <a href="../essays.html" class="back-link">&larr; Essays</a>
+
+        <header class="page-header">
+            <div class="essay-meta">Month Year &bull; Category</div>
+            <h1 class="page-title">Essay Title</h1>
+        </header>
+
+        <div class="essay-body">
+            <!-- ==================== WRITE HERE ==================== -->
+            <p><strong>Draft &mdash; placeholder text.</strong> Replace everything between these markers with your own
+                writing. The elements below are here only to show how each one is styled.</p>
+
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                ex ea commodo consequat.</p>
+
+            <h2>A section heading</h2>
+
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                Inline <code>code</code> looks like this, and <a href="#">a link</a> looks like this.</p>
+
+            <blockquote>A pull quote or an excerpt you want to set apart from the surrounding prose.</blockquote>
+
+            <ul>
+                <li>First list item.</li>
+                <li>Second list item.</li>
+            </ul>
+
+            <pre><code>$ a code block
+  for commands or snippets</code></pre>
+            <!-- ================== END WRITE HERE ================== -->
+        </div>
+
+        <footer class="essay-footer">
+            <a href="../essays.html" class="back-link">&larr; All essays</a>
+        </footer>
+    </article>
+</body>
+
+</html>
